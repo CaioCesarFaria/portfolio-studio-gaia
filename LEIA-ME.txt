@@ -1,0 +1,7 @@
+Portfólio de sistemas · Studio Gaia
+
+Para colocar no ar: envie a pasta inteira para uma hospedagem (Netlify, Vercel, GitHub Pages ou a hospedagem de vocês). No Netlify, basta arrastar a pasta em app.netlify.com/drop.
+
+Para ver no computador antes de publicar: não abra o index.html com dois cliques, porque o navegador bloqueia os scripts abertos direto do disco e a página fica incompleta. Abra por um servidor local, por exemplo no terminal, dentro desta pasta: python3 -m http.server 8000 e depois acesse http://localhost:8000. No VS Code, a extensão Live Server também funciona.
+
+Contato: o número do WhatsApp fica em app.js, na linha "whatsapp:".
